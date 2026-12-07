@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sebuxdev.github.io/portofolio_perso/sitemap.xml
